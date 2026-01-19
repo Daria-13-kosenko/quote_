@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.page {
+  background-color: #cfcccc;
+  padding: 24px 12px;
+  height: 100vh;
+}
+.container {
+  width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
